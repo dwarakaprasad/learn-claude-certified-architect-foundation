@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: messages-api-stepwise-walkthrough
+expected_outcome: |
+  Resolves 1.2 S1 to domain-01/02-coordinator-subagents/01-dynamic-subagent-selection, gives a short orientation plus the first stage (the Messages API basics as used in that file, with line links and D1 › 1.2 citations), then pauses with a check-in instead of dumping all stages.

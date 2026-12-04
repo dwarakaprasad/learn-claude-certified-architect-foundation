@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: casual-prompts-question
+expected_outcome: |
+  Treated as a walkthrough of domain-01/02-coordinator-subagents/02-research-scope-partitioning/example.py (not a generic section explanation), with the prompts quoted from the code, the lesson-carrying sentences highlighted, and each tied to a D1 › 1.2 bullet.
