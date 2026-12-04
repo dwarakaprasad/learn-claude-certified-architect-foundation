@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sdk-subagent-full-walkthrough
+expected_outcome: |
+  A single full walkthrough of the Agent SDK example: library basics (query, message types), each ClaudeAgentOptions and AgentDefinition argument, every prompt with the key positive/negative sentences highlighted and the naive vs improved difference, the data setup, the flow, the outcomes, and a code-to-bullet table, with D1 › 1.3 citations attached to code lines throughout.
