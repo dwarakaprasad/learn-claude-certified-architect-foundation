@@ -1,0 +1,4 @@
+anthropic>=0.40,<1
+claude-agent-sdk>=0.2.189,<1
+python-dotenv>=1,<2
+jsonschema>=4,<5
