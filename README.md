@@ -27,3 +27,4 @@ Keep `.env` private; it is ignored by Git. API requests can incur charges.
 - [Domain 1: Agentic Architecture & Orchestration](domain-01/README.md)
   - [1.1: Agentic loops](domain-01/01-agentic-loops/README.md)
   - [1.2: Coordinator-subagent patterns](domain-01/02-coordinator-subagents/README.md)
+  - [1.3: Subagent invocation, context passing, and spawning](domain-01/03-subagent-invocation/README.md)
